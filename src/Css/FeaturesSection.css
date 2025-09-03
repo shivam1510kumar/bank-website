@@ -1,0 +1,124 @@
+    .features-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    padding: 5rem 8%;
+    margin: 4rem auto;
+    border-radius: 0px; /* ✅ Rectangular background */
+    overflow: hidden;
+    color: #111;
+    background: #f9f9f9; /* Light neutral base */
+    }
+
+    /* 🔥 Full rectangular animated gradient overlay */
+    .animated-bg {
+    position: absolute;
+    inset: 0; /* ✅ Fill whole rectangle */
+    background: linear-gradient(135deg, #2575fc, #6a11cb, #ff512f, #dd2476);
+    background-size: 300% 300%;
+    animation: gradientFlow 12s ease infinite;
+    z-index: 0;
+    opacity: 0.15; /* Subtle modern feel */
+    }
+
+    @keyframes gradientFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+    }
+
+
+    .features-left,
+    .features-right {
+    position: relative;
+    z-index: 1;
+    }
+
+    .features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    }
+
+    /* 🔥 Glassmorphism effect */
+    .glass-card {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 1.5rem;
+    text-align: left;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .glass-card:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: translateY(-5px);
+    }
+
+    .feature-card .icon {
+    font-size: 2rem;
+    color: #2575fc;
+    margin-bottom: 0.8rem;
+    }
+
+    .feature-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.4rem;
+    color: #111;
+    }
+
+    .feature-card p {
+    font-size: 0.95rem;
+    color: #333;
+    line-height: 1.5;
+    }
+
+    /* Right Section */
+    .features-right h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    }
+
+    .features-right h2 .highlight {
+    color: #2575fc;
+    }
+
+    .features-right p {
+    color: #444;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    }
+
+    .demo-btn {
+    background: #2575fc;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 14px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    transition: all 0.3s ease;
+    }
+
+    .demo-btn:hover {
+    background: #0e5ae3;
+    box-shadow: 0 8px 20px rgba(37, 117, 252, 0.4);
+    }
+
+    .play-icon {
+    font-size: 1.2rem;
+    }

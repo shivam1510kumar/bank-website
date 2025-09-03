@@ -1,0 +1,187 @@
+    /* Container */
+    .container {
+    display: flex;
+    height: 500px;
+    max-width: 1200px;
+    margin: 40px auto;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+    border-radius: 20px;
+    overflow: hidden;
+    background: #f8faff;
+    font-family: "Segoe UI", sans-serif;
+    transition: all 0.4s ease;
+    }
+
+    /* Left Panel */
+    .left-panel {
+    flex: 0 0 420px;
+    background: linear-gradient(180deg, #003b7a, #0059b3);
+    color: white;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px 0 0 20px;
+    position: relative;
+    }
+
+    .header {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    text-align: center;
+    }
+
+    .main-title {
+    margin: 0;
+    font-weight: 700;
+    font-size: 22px;
+    color: #a5000b;
+    }
+
+    .sub-title {
+    margin: 5px 0 0;
+    font-weight: 500;
+    font-size: 16px;
+    color: #0f3d73;
+    }
+
+    /* Feature Items */
+    .features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    }
+
+    .feature-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+    }
+
+    .icon-circle {
+    background: white;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease;
+    }
+
+    .icon-circle:hover {
+    transform: scale(1.15);
+    }
+
+    .icon {
+    font-size: 22px;
+    color: #a5000b;
+    }
+
+    .feature-text {
+    font-weight: 600;
+    line-height: 1.3;
+    margin: 0;
+    }
+
+    /* Controls with round buttons */
+    .carousel-controls {
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    }
+
+    .round-btn {
+    background: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    color: #003b7a;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    }
+
+    .round-btn:hover {
+    background: #a5000b;
+    color: white;
+    transform: scale(1.2) rotate(10deg);
+    }
+
+    /* Dots */
+    .dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+    }
+
+    .dot {
+    width: 10px;
+    height: 10px;
+    background: #ddd;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    }
+
+    .dot.active {
+    background: #a5000b;
+    transform: scale(1.3);
+    }
+
+    /* Right Panel */
+    .right-panel {
+    flex: 1;
+    background: url('../assets/phone.png') center center / contain no-repeat;
+    border-radius: 0 20px 20px 0;
+    position: relative;
+    }
+
+    .overlay-features {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: grid;
+    gap: 12px;
+    }
+
+    .overlay-item {
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(6px);
+    border-radius: 12px;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #003b7a;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    }
+
+    .overlay-icon {
+    font-size: 18px;
+    color: #a5000b;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+    .container {
+        flex-direction: column;
+        height: auto;
+    }
+    .left-panel {
+        flex: unset;
+        border-radius: 20px 20px 0 0;
+    }
+    .right-panel {
+        height: 300px;
+        border-radius: 0 0 20px 20px;
+    }
+    }

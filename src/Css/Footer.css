@@ -1,0 +1,175 @@
+    .footer {
+    position: relative;
+    background: #050d1a;
+    color: #d6e2ff;
+    padding: 70px 20px 20px;
+    overflow: hidden;
+    font-family: "Poppins", sans-serif;
+    }
+
+    /* Dynamic bluish animated gradient */
+    .footer-animation {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        120deg,
+        rgba(0, 123, 255, 0.08) 25%,
+        rgba(0, 200, 255, 0.08) 50%,
+        rgba(0, 123, 255, 0.08) 75%
+    );
+    background-size: 200% 100%;
+    animation: slideLines 8s linear infinite;
+    z-index: 0;
+    }
+    @keyframes slideLines {
+    0% { background-position: 0 0; }
+    100% { background-position: 200% 0; }
+    }
+
+    .footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 40px;
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: auto;
+    }
+
+    .footer-logo {
+    width: 70px;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 0 12px #009dff);
+    }
+
+    .footer-about p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #b8cfff;
+    }
+
+    /* Section Headings */
+    .footer-links h3,
+    .footer-social h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #fff;
+    font-weight: 600;
+    position: relative;
+    }
+    .footer-links h3::after,
+    .footer-social h3::after {
+    content: "";
+    display: block;
+    width: 35px;
+    height: 3px;
+    background: linear-gradient(135deg, #00aaff, #0066ff);
+    margin-top: 6px;
+    border-radius: 2px;
+    transition: 0.3s;
+    }
+
+    /* Links */
+    .footer-links ul {
+    list-style: none;
+    padding: 0;
+    }
+    .footer-links ul li {
+    margin-bottom: 10px;
+    }
+    .footer-links ul li a {
+    text-decoration: none;
+    color: #a7bfff;
+    font-size: 14px;
+    position: relative;
+    transition: all 0.3s ease;
+    }
+    .footer-links ul li a:hover {
+    color: #00aaff;
+    text-shadow: 0 0 10px rgba(0, 174, 255, 0.8);
+    }
+
+    /* Social Icons */
+    .footer-social .social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    }
+    .footer-social .social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 50%;
+    color: #d6e2ff;
+    font-size: 18px;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+    }
+    .footer-social .social-icons a:hover {
+    background: linear-gradient(135deg, #00aaff, #0066ff);
+    color: #fff;
+    transform: translateY(-6px) scale(1.1);
+    box-shadow: 0 0 16px rgba(0, 174, 255, 0.6);
+    }
+
+    /* Bottom */
+    .footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    position: relative;
+    z-index: 1;
+    }
+    .footer-bottom hr {
+    border: 1px solid rgba(0, 174, 255, 0.4);
+    margin-bottom: 12px;
+    }
+    .footer-bottom p {
+    color: #7a8da6;
+    font-size: 13px;
+    }
+
+    /* Scroll Button */
+    .scroll-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00aaff, #0066ff);
+    color: #fff;
+    cursor: pointer;
+    font-size: 18px;
+    z-index: 999;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+    .scroll-top:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 6px 18px rgba(0, 174, 255, 0.7);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+    }
+    @media (max-width: 600px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-social .social-icons {
+        justify-content: center;
+    }
+    }

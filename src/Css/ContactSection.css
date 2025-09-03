@@ -1,0 +1,236 @@
+    .contact-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 4rem 6%;
+    font-family: "Poppins", sans-serif;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #0a0f2d, #001f4a);
+    color: #fff;
+    }
+
+    /* 🔥 Animated Gradient Background */
+    .contact-section::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    top: -50%;
+    left: -50%;
+    background: conic-gradient(
+        from 180deg,
+        #0076ff20,
+        #ff00ff20,
+        #00ffcc20,
+        #0076ff20
+    );
+    animation: rotateBg 16s linear infinite;
+    z-index: 0;
+    }
+    @keyframes rotateBg {
+    100% {
+        transform: rotate(360deg);
+    }
+    }
+
+    .contact-left,
+    .contact-right {
+    position: relative;
+    z-index: 1;
+    }
+
+    /* LEFT SIDE */
+    .contact-left {
+    flex: 1;
+    }
+
+    .contact-left h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.3;
+    }
+
+    .blue-text {
+    color: #00c3ff;
+    }
+
+    .contact-left p {
+    margin: 1rem 0;
+    color: #bbb;
+    font-size: 1rem;
+    }
+
+    .contact-info p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0.6rem 0;
+    font-size: 1rem;
+    transition: 0.3s;
+    }
+
+    .contact-info p:hover {
+    color: #00c3ff;
+    transform: translateX(8px);
+    }
+
+    /* TEAM BOX */
+    .team-box {
+    margin-top: 2rem;
+    background: #0f1635;
+    padding: 1.5rem;
+    border-radius: 14px;
+    text-align: center;
+    transition: 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+    }
+
+    .team-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 195, 255, 0.25);
+    }
+
+    .team-box h4 {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    color: #fff;
+    }
+
+    .job-board-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #0076ff, #00c3ff);
+    color: #fff;
+    padding: 0.6rem 1.4rem;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+    }
+
+    .job-board-btn:hover {
+    background: linear-gradient(90deg, #00c3ff, #0076ff);
+    box-shadow: 0 0 12px #00c3ff90;
+    }
+
+    /* FORM (Solid Modern Style, No Blur) */
+    .contact-right {
+    flex: 1;
+    padding: 2rem;
+    border-radius: 16px;
+    background: #0f1635; /* Solid panel */
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .contact-right form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    }
+
+    .form-row {
+    display: flex;
+    gap: 1rem;
+    }
+
+    .input-group {
+    position: relative;
+    flex: 1;
+    }
+
+    .input-group input,
+    .input-group select,
+    .input-group textarea {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: #141b3a;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+    }
+
+    .input-group textarea {
+    min-height: 120px;
+    resize: vertical;
+    }
+
+    .input-group label {
+    position: absolute;
+    top: 50%;
+    left: 1rem;
+    transform: translateY(-50%);
+    font-size: 0.9rem;
+    color: #888;
+    pointer-events: none;
+    transition: 0.3s ease;
+    background: transparent;
+    padding: 0 4px;
+    }
+
+    .input-group input:focus,
+    .input-group select:focus,
+    .input-group textarea:focus {
+    border-color: #00c3ff;
+    box-shadow: 0 0 10px #00c3ff70;
+    }
+
+    .input-group input:valid + label,
+    .input-group input:focus + label,
+    .input-group select:valid + label,
+    .input-group select:focus + label,
+    .input-group textarea:valid + label,
+    .input-group textarea:focus + label {
+    top: -10px;
+    left: 0.8rem;
+    font-size: 0.75rem;
+    color: #00c3ff;
+    background: #0f1635;
+    padding: 0 6px;
+    border-radius: 4px;
+    }
+
+    /* SUBMIT BUTTON */
+    .submit-btn {
+    background: linear-gradient(90deg, #0076ff, #00c3ff);
+    color: #fff;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    }
+
+    .submit-btn:hover {
+    box-shadow: 0 0 18px #00c3ff90;
+    transform: translateY(-3px);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+    .contact-section {
+        flex-direction: column;
+        padding: 3rem 2rem;
+    }
+    .contact-left {
+        text-align: center;
+    }
+    .form-row {
+        flex-direction: column;
+    }
+    }
+
+    @media (max-width: 600px) {
+    .contact-left h2 {
+        font-size: 1.8rem;
+    }
+    .submit-btn {
+        width: 100%;
+        text-align: center;
+    }
+    }
